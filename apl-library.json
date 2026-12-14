@@ -1,0 +1,20 @@
+{
+  "name": "jafgen",
+  "package": "jafgen",
+  "version": "1.0.0",
+  "title": "مكتبة jafgen للغة APL",
+  "description": "مكتبة jafgen للغة APL. كلمات عربية للغة APL تلف حزمة jafgen.",
+  "entry": "jafgen_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jafgen"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jafgen"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jafgen"
+}
